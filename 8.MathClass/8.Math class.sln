@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "8.Math class", "8.Math class\8.Math class.csproj", "{DD4B9BA3-C380-4EBD-8DCA-E4A25A70DD1C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DD4B9BA3-C380-4EBD-8DCA-E4A25A70DD1C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DD4B9BA3-C380-4EBD-8DCA-E4A25A70DD1C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DD4B9BA3-C380-4EBD-8DCA-E4A25A70DD1C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DD4B9BA3-C380-4EBD-8DCA-E4A25A70DD1C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {FE844569-9642-45C9-92EE-74FBDE7A0BA5}
+	EndGlobalSection
+EndGlobal

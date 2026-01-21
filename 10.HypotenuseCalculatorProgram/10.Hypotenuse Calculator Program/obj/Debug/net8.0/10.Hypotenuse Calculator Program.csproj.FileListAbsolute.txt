@@ -1,0 +1,14 @@
+C:\Users\shani\Desktop\MyStepByStepProgram\10.Hypotenuse Calculator Program\10.Hypotenuse Calculator Program\bin\Debug\net8.0\10.Hypotenuse Calculator Program.exe
+C:\Users\shani\Desktop\MyStepByStepProgram\10.Hypotenuse Calculator Program\10.Hypotenuse Calculator Program\bin\Debug\net8.0\10.Hypotenuse Calculator Program.deps.json
+C:\Users\shani\Desktop\MyStepByStepProgram\10.Hypotenuse Calculator Program\10.Hypotenuse Calculator Program\bin\Debug\net8.0\10.Hypotenuse Calculator Program.runtimeconfig.json
+C:\Users\shani\Desktop\MyStepByStepProgram\10.Hypotenuse Calculator Program\10.Hypotenuse Calculator Program\bin\Debug\net8.0\10.Hypotenuse Calculator Program.dll
+C:\Users\shani\Desktop\MyStepByStepProgram\10.Hypotenuse Calculator Program\10.Hypotenuse Calculator Program\bin\Debug\net8.0\10.Hypotenuse Calculator Program.pdb
+C:\Users\shani\Desktop\MyStepByStepProgram\10.Hypotenuse Calculator Program\10.Hypotenuse Calculator Program\obj\Debug\net8.0\10.Hypotenuse Calculator Program.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\shani\Desktop\MyStepByStepProgram\10.Hypotenuse Calculator Program\10.Hypotenuse Calculator Program\obj\Debug\net8.0\10.Hypotenuse Calculator Program.AssemblyInfoInputs.cache
+C:\Users\shani\Desktop\MyStepByStepProgram\10.Hypotenuse Calculator Program\10.Hypotenuse Calculator Program\obj\Debug\net8.0\10.Hypotenuse Calculator Program.AssemblyInfo.cs
+C:\Users\shani\Desktop\MyStepByStepProgram\10.Hypotenuse Calculator Program\10.Hypotenuse Calculator Program\obj\Debug\net8.0\10.Hypotenuse Calculator Program.csproj.CoreCompileInputs.cache
+C:\Users\shani\Desktop\MyStepByStepProgram\10.Hypotenuse Calculator Program\10.Hypotenuse Calculator Program\obj\Debug\net8.0\10.Hypotenuse Calculator Program.dll
+C:\Users\shani\Desktop\MyStepByStepProgram\10.Hypotenuse Calculator Program\10.Hypotenuse Calculator Program\obj\Debug\net8.0\refint\10.Hypotenuse Calculator Program.dll
+C:\Users\shani\Desktop\MyStepByStepProgram\10.Hypotenuse Calculator Program\10.Hypotenuse Calculator Program\obj\Debug\net8.0\10.Hypotenuse Calculator Program.pdb
+C:\Users\shani\Desktop\MyStepByStepProgram\10.Hypotenuse Calculator Program\10.Hypotenuse Calculator Program\obj\Debug\net8.0\10.Hypotenuse Calculator Program.genruntimeconfig.cache
+C:\Users\shani\Desktop\MyStepByStepProgram\10.Hypotenuse Calculator Program\10.Hypotenuse Calculator Program\obj\Debug\net8.0\ref\10.Hypotenuse Calculator Program.dll

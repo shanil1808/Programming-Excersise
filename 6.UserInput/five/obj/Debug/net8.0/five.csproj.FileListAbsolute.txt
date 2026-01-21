@@ -1,0 +1,14 @@
+C:\Users\shani\Desktop\MyStepByStepProgram\five\five\bin\Debug\net8.0\five.exe
+C:\Users\shani\Desktop\MyStepByStepProgram\five\five\bin\Debug\net8.0\five.deps.json
+C:\Users\shani\Desktop\MyStepByStepProgram\five\five\bin\Debug\net8.0\five.runtimeconfig.json
+C:\Users\shani\Desktop\MyStepByStepProgram\five\five\bin\Debug\net8.0\five.dll
+C:\Users\shani\Desktop\MyStepByStepProgram\five\five\bin\Debug\net8.0\five.pdb
+C:\Users\shani\Desktop\MyStepByStepProgram\five\five\obj\Debug\net8.0\five.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\shani\Desktop\MyStepByStepProgram\five\five\obj\Debug\net8.0\five.AssemblyInfoInputs.cache
+C:\Users\shani\Desktop\MyStepByStepProgram\five\five\obj\Debug\net8.0\five.AssemblyInfo.cs
+C:\Users\shani\Desktop\MyStepByStepProgram\five\five\obj\Debug\net8.0\five.csproj.CoreCompileInputs.cache
+C:\Users\shani\Desktop\MyStepByStepProgram\five\five\obj\Debug\net8.0\five.dll
+C:\Users\shani\Desktop\MyStepByStepProgram\five\five\obj\Debug\net8.0\refint\five.dll
+C:\Users\shani\Desktop\MyStepByStepProgram\five\five\obj\Debug\net8.0\five.pdb
+C:\Users\shani\Desktop\MyStepByStepProgram\five\five\obj\Debug\net8.0\five.genruntimeconfig.cache
+C:\Users\shani\Desktop\MyStepByStepProgram\five\five\obj\Debug\net8.0\ref\five.dll
